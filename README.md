@@ -17,3 +17,13 @@ Run [`db/neon-setup.sql`](db/neon-setup.sql) once in the Neon SQL Editor for the
 The app supports parent email/password accounts. A parent can create and manage multiple child profiles without giving children separate logins. Each child has an independent age, daily limit, blocked keywords, and screen-time history. Passwords and parent sessions are managed by Better Auth.
 
 After updating an existing database, run the complete [`db/neon-setup.sql`](db/neon-setup.sql) script again. It creates the child-profile table, moves the existing child settings and sessions into that profile, and is safe to rerun. The dashboard timer records sessions while it is running; a browser dashboard cannot detect time spent in other phone apps on its own.
+
+
+GET / HTTP/1.1
+Host: lms.astanait.edu.kz
+User-Agent: Mozilla/5.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.9
+Accept-Encoding: gzip, deflate, br
+Connection: close
+Upgrade-Insecure-Requests: 1
